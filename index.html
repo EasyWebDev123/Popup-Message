@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Popup Message</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="container">
+    <h1>Enter your Details</h1>
+    <form class="email">
+       <input type="email" aria-label="email" placeholder="Enter your Username">
+    </form>
+    <form class="password">
+       <input type="password" aria-label="password" placeholder="Enter your password" id="password">
+    </form>
+    <button type="submit" class="btn" onclick="openPopup()">LOGIN</button>
+    <div class="popup" id="popup">
+      <img src="checked.svg" alt="">
+      <h2>Welcome Back!</h2>
+      <p>You have successfully logged in.</p>
+      <button type="button" onclick="closePopup()">OK</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
